@@ -12,86 +12,86 @@ Nightlab's pull requests, accepted by the people who run these projects.
 
 | Project | Stars | Change |
 | --- | --- | --- |
-| [irahardianto/pi-mcp-extension](https://github.com/irahardianto/pi-mcp-extension) | 14 | [fix(lifecycle): skip a repeated session_start event in Pi RPC transitions](https://github.com/irahardianto/pi-mcp-extension/pull/406) |
-| [hslee16/Archy](https://github.com/hslee16/Archy) | 11 | [fix(duplicates,coupling): classify test and vendored paths relative to the scan root (#1241)](https://github.com/hslee16/Archy/pull/1429) |
+| [irahardianto/pi-mcp-extension](https://github.com/irahardianto/pi-mcp-extension) | 15 | [fix(lifecycle): skip a repeated session_start event in Pi RPC transitions](https://github.com/irahardianto/pi-mcp-extension/pull/406) |
+| [hslee16/Archy](https://github.com/hslee16/Archy) | 12 | [fix(duplicates,coupling): classify test and vendored paths relative to the scan root (#1241)](https://github.com/hslee16/Archy/pull/1429) |
 | [yanicklandry/khipuchat](https://github.com/yanicklandry/khipuchat) | 0 | [fix(search): treat keyword queries as plain text so FTS5 syntax cannot throw (#9)](https://github.com/yanicklandry/khipuchat/pull/12) |
-| [hslee16/Archy](https://github.com/hslee16/Archy) | 11 | [test(contracts): pin the JSON metadata guard with protected and acyclic contracts (#1383)](https://github.com/hslee16/Archy/pull/1404) |
-| [hslee16/Archy](https://github.com/hslee16/Archy) | 11 | [test(headers): pin the separator rule in _is_header_field_line (#1382)](https://github.com/hslee16/Archy/pull/1403) |
-| [hslee16/Archy](https://github.com/hslee16/Archy) | 11 | [fix(check): emit GitHub error annotations for SDP error mode and layer presence failures (#1224)](https://github.com/hslee16/Archy/pull/1385) |
-| [hslee16/Archy](https://github.com/hslee16/Archy) | 11 | [fix(dsm): count summary back-edges against dependency order in every grouping (#1213)](https://github.com/hslee16/Archy/pull/1380) |
-| [hslee16/Archy](https://github.com/hslee16/Archy) | 11 | [fix(contracts): serialize layers contract metadata in CLI JSON output (#1220)](https://github.com/hslee16/Archy/pull/1381) |
-| [hslee16/Archy](https://github.com/hslee16/Archy) | 11 | [fix(diff): stop reporting a resolved required-reach row as "now reaches" (#1372)](https://github.com/hslee16/Archy/pull/1377) |
-| [hslee16/Archy](https://github.com/hslee16/Archy) | 11 | [fix(graph): keep the package edge for \`from . import submodule, NAME\` (#1203)](https://github.com/hslee16/Archy/pull/1376) |
-| [hslee16/Archy](https://github.com/hslee16/Archy) | 11 | [fix(index): keep an unreadable stub or extension leaf in the cached graph (#1293)](https://github.com/hslee16/Archy/pull/1375) |
-| [hslee16/Archy](https://github.com/hslee16/Archy) | 11 | [fix(action): list a finding hidden by \`# archy: disable=\` as suppressed, not fixed (#1312)](https://github.com/hslee16/Archy/pull/1374) |
-| [irahardianto/pi-mcp-extension](https://github.com/irahardianto/pi-mcp-extension) | 14 | [fix(pagination): reject repeated cursors in tool and resource discovery](https://github.com/irahardianto/pi-mcp-extension/pull/381) |
-| [hslee16/Archy](https://github.com/hslee16/Archy) | 11 | [fix(conventions): apply the graph's src. rewrite in --module (#1273)](https://github.com/hslee16/Archy/pull/1350) |
-| [hslee16/Archy](https://github.com/hslee16/Archy) | 11 | [fix(check): say when a config declares no rule at all (#1226)](https://github.com/hslee16/Archy/pull/1349) |
-| [hslee16/Archy](https://github.com/hslee16/Archy) | 11 | [refactor(cli): share the dsm/render matrix options and merge _load_graph's except clauses (part of #826)](https://github.com/hslee16/Archy/pull/1286) |
-| [hslee16/Archy](https://github.com/hslee16/Archy) | 11 | [refactor(cli): share the install/uninstall target options and the scope mapping (part of #826)](https://github.com/hslee16/Archy/pull/1276) |
-| [hslee16/Archy](https://github.com/hslee16/Archy) | 11 | [refactor(cli): share the churn --since option, its error wrapping and the dsm bounds checks (part of #826)](https://github.com/hslee16/Archy/pull/1267) |
-| [hslee16/Archy](https://github.com/hslee16/Archy) | 11 | [refactor(cli): share the path argument and --format option declarations (part of #826)](https://github.com/hslee16/Archy/pull/1173) |
-| [hslee16/Archy](https://github.com/hslee16/Archy) | 11 | [test(safety): an audit hook catches DNS lookups, raw _socket connects and bind (#693)](https://github.com/hslee16/Archy/pull/1172) |
-| [hslee16/Archy](https://github.com/hslee16/Archy) | 11 | [test(cli): fail when a layer-reading command lacks @_layer_config_errors (#822)](https://github.com/hslee16/Archy/pull/1171) |
-| [hslee16/Archy](https://github.com/hslee16/Archy) | 11 | [test(install): pin that uninstall keeps other servers and writes nothing else (#697)](https://github.com/hslee16/Archy/pull/1170) |
-| [hslee16/Archy](https://github.com/hslee16/Archy) | 11 | [fix(index): catch same-size edits with a restored mtime (#744)](https://github.com/hslee16/Archy/pull/1169) |
-| [hslee16/Archy](https://github.com/hslee16/Archy) | 11 | [fix(plugin): skip an archy on PATH whose version is outside the shim's spec (#773)](https://github.com/hslee16/Archy/pull/1168) |
-| [hslee16/Archy](https://github.com/hslee16/Archy) | 11 | [test(conventions): pin the shadow-root, re-export, frozen-config and collection-field rules (#889)](https://github.com/hslee16/Archy/pull/1167) |
-| [hslee16/Archy](https://github.com/hslee16/Archy) | 11 | [fix(conventions): apply the max_modules scan-size guard to conventions, brief and their MCP tools (#789)](https://github.com/hslee16/Archy/pull/1153) |
-| [hslee16/Archy](https://github.com/hslee16/Archy) | 11 | [fix(graph): resolve from-imports through init-less directories to their submodules (#741)](https://github.com/hslee16/Archy/pull/1150) |
-| [hslee16/Archy](https://github.com/hslee16/Archy) | 11 | [fix(impact): follow implicit package-init edges in affected and impact (#745)](https://github.com/hslee16/Archy/pull/1146) |
-| [hslee16/Archy](https://github.com/hslee16/Archy) | 11 | [fix(graph): follow a re-export chain by the source name, not the local alias (#742)](https://github.com/hslee16/Archy/pull/1142) |
-| [hslee16/Archy](https://github.com/hslee16/Archy) | 11 | [fix(mcp): archy_check carries the configured sdp_mode](https://github.com/hslee16/Archy/pull/1092) |
-| [hslee16/Archy](https://github.com/hslee16/Archy) | 11 | [fix(conventions): module views and naming read module-level definitions only, not nested ones](https://github.com/hslee16/Archy/pull/1091) |
-| [hslee16/Archy](https://github.com/hslee16/Archy) | 11 | [fix(conventions): the exit census reads match cases and else guards, and skips status-0 exits](https://github.com/hslee16/Archy/pull/1069) |
-| [hslee16/Archy](https://github.com/hslee16/Archy) | 11 | [feat(cli): add --lens to what-to-refactor-next, matching the MCP tool](https://github.com/hslee16/Archy/pull/1068) |
-| [EvoScientist/EvoScientist](https://github.com/EvoScientist/EvoScientist) | 5,172 | [fix(notifier): announce a background process exit once per thread (#689)](https://github.com/EvoScientist/EvoScientist/pull/896) |
-| [hslee16/Archy](https://github.com/hslee16/Archy) | 11 | [test(install): skip the setgid staging test where new folders do not inherit the bit](https://github.com/hslee16/Archy/pull/1021) |
-| [hslee16/Archy](https://github.com/hslee16/Archy) | 11 | [fix(score): compare --strict with a score of the same scope](https://github.com/hslee16/Archy/pull/1012) |
-| [hslee16/Archy](https://github.com/hslee16/Archy) | 11 | [fix(dsm): name cycle-closing edges whatever the module names sort to](https://github.com/hslee16/Archy/pull/1011) |
-| [hslee16/Archy](https://github.com/hslee16/Archy) | 11 | [fix(graph): skip hidden directories below the scan root](https://github.com/hslee16/Archy/pull/1010) |
-| [hslee16/Archy](https://github.com/hslee16/Archy) | 11 | [fix(install): write through symlinks and keep file modes](https://github.com/hslee16/Archy/pull/1009) |
-| [irahardianto/pi-mcp-extension](https://github.com/irahardianto/pi-mcp-extension) | 14 | [fix(config): honor callbackPort with a portless callbackUrl](https://github.com/irahardianto/pi-mcp-extension/pull/377) |
+| [hslee16/Archy](https://github.com/hslee16/Archy) | 12 | [test(contracts): pin the JSON metadata guard with protected and acyclic contracts (#1383)](https://github.com/hslee16/Archy/pull/1404) |
+| [hslee16/Archy](https://github.com/hslee16/Archy) | 12 | [test(headers): pin the separator rule in _is_header_field_line (#1382)](https://github.com/hslee16/Archy/pull/1403) |
+| [hslee16/Archy](https://github.com/hslee16/Archy) | 12 | [fix(check): emit GitHub error annotations for SDP error mode and layer presence failures (#1224)](https://github.com/hslee16/Archy/pull/1385) |
+| [hslee16/Archy](https://github.com/hslee16/Archy) | 12 | [fix(dsm): count summary back-edges against dependency order in every grouping (#1213)](https://github.com/hslee16/Archy/pull/1380) |
+| [hslee16/Archy](https://github.com/hslee16/Archy) | 12 | [fix(contracts): serialize layers contract metadata in CLI JSON output (#1220)](https://github.com/hslee16/Archy/pull/1381) |
+| [hslee16/Archy](https://github.com/hslee16/Archy) | 12 | [fix(diff): stop reporting a resolved required-reach row as "now reaches" (#1372)](https://github.com/hslee16/Archy/pull/1377) |
+| [hslee16/Archy](https://github.com/hslee16/Archy) | 12 | [fix(graph): keep the package edge for \`from . import submodule, NAME\` (#1203)](https://github.com/hslee16/Archy/pull/1376) |
+| [hslee16/Archy](https://github.com/hslee16/Archy) | 12 | [fix(index): keep an unreadable stub or extension leaf in the cached graph (#1293)](https://github.com/hslee16/Archy/pull/1375) |
+| [hslee16/Archy](https://github.com/hslee16/Archy) | 12 | [fix(action): list a finding hidden by \`# archy: disable=\` as suppressed, not fixed (#1312)](https://github.com/hslee16/Archy/pull/1374) |
+| [irahardianto/pi-mcp-extension](https://github.com/irahardianto/pi-mcp-extension) | 15 | [fix(pagination): reject repeated cursors in tool and resource discovery](https://github.com/irahardianto/pi-mcp-extension/pull/381) |
+| [hslee16/Archy](https://github.com/hslee16/Archy) | 12 | [fix(conventions): apply the graph's src. rewrite in --module (#1273)](https://github.com/hslee16/Archy/pull/1350) |
+| [hslee16/Archy](https://github.com/hslee16/Archy) | 12 | [fix(check): say when a config declares no rule at all (#1226)](https://github.com/hslee16/Archy/pull/1349) |
+| [hslee16/Archy](https://github.com/hslee16/Archy) | 12 | [refactor(cli): share the dsm/render matrix options and merge _load_graph's except clauses (part of #826)](https://github.com/hslee16/Archy/pull/1286) |
+| [hslee16/Archy](https://github.com/hslee16/Archy) | 12 | [refactor(cli): share the install/uninstall target options and the scope mapping (part of #826)](https://github.com/hslee16/Archy/pull/1276) |
+| [hslee16/Archy](https://github.com/hslee16/Archy) | 12 | [refactor(cli): share the churn --since option, its error wrapping and the dsm bounds checks (part of #826)](https://github.com/hslee16/Archy/pull/1267) |
+| [hslee16/Archy](https://github.com/hslee16/Archy) | 12 | [refactor(cli): share the path argument and --format option declarations (part of #826)](https://github.com/hslee16/Archy/pull/1173) |
+| [hslee16/Archy](https://github.com/hslee16/Archy) | 12 | [test(safety): an audit hook catches DNS lookups, raw _socket connects and bind (#693)](https://github.com/hslee16/Archy/pull/1172) |
+| [hslee16/Archy](https://github.com/hslee16/Archy) | 12 | [test(cli): fail when a layer-reading command lacks @_layer_config_errors (#822)](https://github.com/hslee16/Archy/pull/1171) |
+| [hslee16/Archy](https://github.com/hslee16/Archy) | 12 | [test(install): pin that uninstall keeps other servers and writes nothing else (#697)](https://github.com/hslee16/Archy/pull/1170) |
+| [hslee16/Archy](https://github.com/hslee16/Archy) | 12 | [fix(index): catch same-size edits with a restored mtime (#744)](https://github.com/hslee16/Archy/pull/1169) |
+| [hslee16/Archy](https://github.com/hslee16/Archy) | 12 | [fix(plugin): skip an archy on PATH whose version is outside the shim's spec (#773)](https://github.com/hslee16/Archy/pull/1168) |
+| [hslee16/Archy](https://github.com/hslee16/Archy) | 12 | [test(conventions): pin the shadow-root, re-export, frozen-config and collection-field rules (#889)](https://github.com/hslee16/Archy/pull/1167) |
+| [hslee16/Archy](https://github.com/hslee16/Archy) | 12 | [fix(conventions): apply the max_modules scan-size guard to conventions, brief and their MCP tools (#789)](https://github.com/hslee16/Archy/pull/1153) |
+| [hslee16/Archy](https://github.com/hslee16/Archy) | 12 | [fix(graph): resolve from-imports through init-less directories to their submodules (#741)](https://github.com/hslee16/Archy/pull/1150) |
+| [hslee16/Archy](https://github.com/hslee16/Archy) | 12 | [fix(impact): follow implicit package-init edges in affected and impact (#745)](https://github.com/hslee16/Archy/pull/1146) |
+| [hslee16/Archy](https://github.com/hslee16/Archy) | 12 | [fix(graph): follow a re-export chain by the source name, not the local alias (#742)](https://github.com/hslee16/Archy/pull/1142) |
+| [hslee16/Archy](https://github.com/hslee16/Archy) | 12 | [fix(mcp): archy_check carries the configured sdp_mode](https://github.com/hslee16/Archy/pull/1092) |
+| [hslee16/Archy](https://github.com/hslee16/Archy) | 12 | [fix(conventions): module views and naming read module-level definitions only, not nested ones](https://github.com/hslee16/Archy/pull/1091) |
+| [hslee16/Archy](https://github.com/hslee16/Archy) | 12 | [fix(conventions): the exit census reads match cases and else guards, and skips status-0 exits](https://github.com/hslee16/Archy/pull/1069) |
+| [hslee16/Archy](https://github.com/hslee16/Archy) | 12 | [feat(cli): add --lens to what-to-refactor-next, matching the MCP tool](https://github.com/hslee16/Archy/pull/1068) |
+| [EvoScientist/EvoScientist](https://github.com/EvoScientist/EvoScientist) | 5,097 | [fix(notifier): announce a background process exit once per thread (#689)](https://github.com/EvoScientist/EvoScientist/pull/896) |
+| [hslee16/Archy](https://github.com/hslee16/Archy) | 12 | [test(install): skip the setgid staging test where new folders do not inherit the bit](https://github.com/hslee16/Archy/pull/1021) |
+| [hslee16/Archy](https://github.com/hslee16/Archy) | 12 | [fix(score): compare --strict with a score of the same scope](https://github.com/hslee16/Archy/pull/1012) |
+| [hslee16/Archy](https://github.com/hslee16/Archy) | 12 | [fix(dsm): name cycle-closing edges whatever the module names sort to](https://github.com/hslee16/Archy/pull/1011) |
+| [hslee16/Archy](https://github.com/hslee16/Archy) | 12 | [fix(graph): skip hidden directories below the scan root](https://github.com/hslee16/Archy/pull/1010) |
+| [hslee16/Archy](https://github.com/hslee16/Archy) | 12 | [fix(install): write through symlinks and keep file modes](https://github.com/hslee16/Archy/pull/1009) |
+| [irahardianto/pi-mcp-extension](https://github.com/irahardianto/pi-mcp-extension) | 15 | [fix(config): honor callbackPort with a portless callbackUrl](https://github.com/irahardianto/pi-mcp-extension/pull/377) |
 | [catatafishen/agentbridge](https://github.com/catatafishen/agentbridge) | 88 | [fix(codex): exported sessions resume in Codex instead of starting a new thread (#1155)](https://github.com/catatafishen/agentbridge/pull/1283) |
-| [hslee16/Archy](https://github.com/hslee16/Archy) | 11 | [fix(mcp): anchor a subdirectory call on the project root's index](https://github.com/hslee16/Archy/pull/1008) |
-| [hslee16/Archy](https://github.com/hslee16/Archy) | 11 | [fix(contracts): a config that defines zero contracts is not verified](https://github.com/hslee16/Archy/pull/1007) |
-| [hslee16/Archy](https://github.com/hslee16/Archy) | 11 | [fix(diff): a new required-reach violation fails --strict, as archy check does](https://github.com/hslee16/Archy/pull/1006) |
-| [EvoScientist/EvoScientist](https://github.com/EvoScientist/EvoScientist) | 5,172 | [fix(middleware): fail the turn when a model refuses after some output (#781)](https://github.com/EvoScientist/EvoScientist/pull/876) |
-| [hslee16/Archy](https://github.com/hslee16/Archy) | 11 | [refactor(conventions): one _assign_targets helper for Assign and AnnAssign targets (#830)](https://github.com/hslee16/Archy/pull/1005) |
+| [hslee16/Archy](https://github.com/hslee16/Archy) | 12 | [fix(mcp): anchor a subdirectory call on the project root's index](https://github.com/hslee16/Archy/pull/1008) |
+| [hslee16/Archy](https://github.com/hslee16/Archy) | 12 | [fix(contracts): a config that defines zero contracts is not verified](https://github.com/hslee16/Archy/pull/1007) |
+| [hslee16/Archy](https://github.com/hslee16/Archy) | 12 | [fix(diff): a new required-reach violation fails --strict, as archy check does](https://github.com/hslee16/Archy/pull/1006) |
+| [EvoScientist/EvoScientist](https://github.com/EvoScientist/EvoScientist) | 5,097 | [fix(middleware): fail the turn when a model refuses after some output (#781)](https://github.com/EvoScientist/EvoScientist/pull/876) |
+| [hslee16/Archy](https://github.com/hslee16/Archy) | 12 | [refactor(conventions): one _assign_targets helper for Assign and AnnAssign targets (#830)](https://github.com/hslee16/Archy/pull/1005) |
 | [RikyZ90/ShibaClaw](https://github.com/RikyZ90/ShibaClaw) | 85 | [test: MCP OAuth callback failure, cancel and retry cases (#191)](https://github.com/RikyZ90/ShibaClaw/pull/203) |
-| [hslee16/Archy](https://github.com/hslee16/Archy) | 11 | [fix(config): an unreadable or non-UTF-8 archy.yaml names the file and the reason, not a traceback](https://github.com/hslee16/Archy/pull/1003) |
-| [software-mansion/argent](https://github.com/software-mansion/argent) | 3,370 | [fix(cli): report a synchronous node spawn failure in foreground server start (#1830)](https://github.com/software-mansion/argent/pull/2063) |
+| [hslee16/Archy](https://github.com/hslee16/Archy) | 12 | [fix(config): an unreadable or non-UTF-8 archy.yaml names the file and the reason, not a traceback](https://github.com/hslee16/Archy/pull/1003) |
+| [software-mansion/argent](https://github.com/software-mansion/argent) | 3,374 | [fix(cli): report a synchronous node spawn failure in foreground server start (#1830)](https://github.com/software-mansion/argent/pull/2063) |
 | [RikyZ90/ShibaClaw](https://github.com/RikyZ90/ShibaClaw) | 85 | [fix: verify MCP readiness before reporting success](https://github.com/RikyZ90/ShibaClaw/pull/202) |
-| [hslee16/Archy](https://github.com/hslee16/Archy) | 11 | [fix(index): report a corrupt or locked cache in one line, and show drift in \`index status\` (#776)](https://github.com/hslee16/Archy/pull/1002) |
+| [hslee16/Archy](https://github.com/hslee16/Archy) | 12 | [fix(index): report a corrupt or locked cache in one line, and show drift in \`index status\` (#776)](https://github.com/hslee16/Archy/pull/1002) |
 | [nrzz/claude-cost-guard](https://github.com/nrzz/claude-cost-guard) | 1 | [Reject words a command does not take (#18)](https://github.com/nrzz/claude-cost-guard/pull/19) |
 | [nrzz/claude-cost-guard](https://github.com/nrzz/claude-cost-guard) | 1 | [Reject unknown flags before a command runs (#15)](https://github.com/nrzz/claude-cost-guard/pull/17) |
-| [EvoScientist/EvoScientist](https://github.com/EvoScientist/EvoScientist) | 5,172 | [fix(llm): check the Anthropic API key on the model, for every caller (#811)](https://github.com/EvoScientist/EvoScientist/pull/845) |
-| [hslee16/Archy](https://github.com/hslee16/Archy) | 11 | [fix(what-to-refactor-next): one renderer for the fused note on every surface (#893)](https://github.com/hslee16/Archy/pull/999) |
-| [hslee16/Archy](https://github.com/hslee16/Archy) | 11 | [fix(contracts): an unreadable contracts config names the file and the reason, not a traceback (#801, #802)](https://github.com/hslee16/Archy/pull/996) |
+| [EvoScientist/EvoScientist](https://github.com/EvoScientist/EvoScientist) | 5,097 | [fix(llm): check the Anthropic API key on the model, for every caller (#811)](https://github.com/EvoScientist/EvoScientist/pull/845) |
+| [hslee16/Archy](https://github.com/hslee16/Archy) | 12 | [fix(what-to-refactor-next): one renderer for the fused note on every surface (#893)](https://github.com/hslee16/Archy/pull/999) |
+| [hslee16/Archy](https://github.com/hslee16/Archy) | 12 | [fix(contracts): an unreadable contracts config names the file and the reason, not a traceback (#801, #802)](https://github.com/hslee16/Archy/pull/996) |
 | [catatafishen/agentbridge](https://github.com/catatafishen/agentbridge) | 88 | [fix(navigation): search_text says why a page is empty](https://github.com/catatafishen/agentbridge/pull/1246) |
-| [EvoScientist/EvoScientist](https://github.com/EvoScientist/EvoScientist) | 5,172 | [fix(tui): show warnings logged while the TUI runs as notifications (#783)](https://github.com/EvoScientist/EvoScientist/pull/818) |
-| [happier-dev/happier](https://github.com/happier-dev/happier) | 2,772 | [fix(protocol): let lazy preprocess schemas project to JSON Schema (#909)](https://github.com/happier-dev/happier/pull/928) |
-| [hslee16/Archy](https://github.com/hslee16/Archy) | 11 | [fix(conventions): \`--emit-headers --write\` fills a one-quote docstring, and exits 1 on one it cannot (#785)](https://github.com/hslee16/Archy/pull/980) |
-| [hslee16/Archy](https://github.com/hslee16/Archy) | 11 | [fix(what-to-refactor-next): report unconsulted git signals as null on the structural lens (#778)](https://github.com/hslee16/Archy/pull/963) |
+| [EvoScientist/EvoScientist](https://github.com/EvoScientist/EvoScientist) | 5,097 | [fix(tui): show warnings logged while the TUI runs as notifications (#783)](https://github.com/EvoScientist/EvoScientist/pull/818) |
+| [happier-dev/happier](https://github.com/happier-dev/happier) | 2,782 | [fix(protocol): let lazy preprocess schemas project to JSON Schema (#909)](https://github.com/happier-dev/happier/pull/928) |
+| [hslee16/Archy](https://github.com/hslee16/Archy) | 12 | [fix(conventions): \`--emit-headers --write\` fills a one-quote docstring, and exits 1 on one it cannot (#785)](https://github.com/hslee16/Archy/pull/980) |
+| [hslee16/Archy](https://github.com/hslee16/Archy) | 12 | [fix(what-to-refactor-next): report unconsulted git signals as null on the structural lens (#778)](https://github.com/hslee16/Archy/pull/963) |
 | [catatafishen/agentbridge](https://github.com/catatafishen/agentbridge) | 88 | [fix: create_run_configuration says why validation failed instead of "Error"](https://github.com/catatafishen/agentbridge/pull/1235) |
-| [hslee16/Archy](https://github.com/hslee16/Archy) | 11 | [fix(refactor): give the hotspot lens its own label floor](https://github.com/hslee16/Archy/pull/946) |
+| [hslee16/Archy](https://github.com/hslee16/Archy) | 12 | [fix(refactor): give the hotspot lens its own label floor](https://github.com/hslee16/Archy/pull/946) |
 | [catatafishen/agentbridge](https://github.com/catatafishen/agentbridge) | 88 | [fix: allow grep pipe filters inside quoted $(...) and prose in --body/--title/--notes/--message](https://github.com/catatafishen/agentbridge/pull/1228) |
-| [hslee16/Archy](https://github.com/hslee16/Archy) | 11 | [fix(brief): say an archy.yaml was found but invalid, instead of that none exists (#790)](https://github.com/hslee16/Archy/pull/944) |
-| [hslee16/Archy](https://github.com/hslee16/Archy) | 11 | [fix(conventions): break a tied family's home on the module name, so it no longer depends on PYTHONHASHSEED (#875)](https://github.com/hslee16/Archy/pull/908) |
-| [hslee16/Archy](https://github.com/hslee16/Archy) | 11 | [fix(affected,impact): resolve git-root-relative changed paths from a subdirectory (#774)](https://github.com/hslee16/Archy/pull/885) |
+| [hslee16/Archy](https://github.com/hslee16/Archy) | 12 | [fix(brief): say an archy.yaml was found but invalid, instead of that none exists (#790)](https://github.com/hslee16/Archy/pull/944) |
+| [hslee16/Archy](https://github.com/hslee16/Archy) | 12 | [fix(conventions): break a tied family's home on the module name, so it no longer depends on PYTHONHASHSEED (#875)](https://github.com/hslee16/Archy/pull/908) |
+| [hslee16/Archy](https://github.com/hslee16/Archy) | 12 | [fix(affected,impact): resolve git-root-relative changed paths from a subdirectory (#774)](https://github.com/hslee16/Archy/pull/885) |
 | [catatafishen/agentbridge](https://github.com/catatafishen/agentbridge) | 88 | [fix(run_tests): report structured results for a failed run (#1169)](https://github.com/catatafishen/agentbridge/pull/1226) |
-| [karanb192/awesome-claude-code-mods](https://github.com/karanb192/awesome-claude-code-mods) | 1,152 | [Add seven nightlab-agent mods to seeds](https://github.com/karanb192/awesome-claude-code-mods/pull/427) |
-| [hslee16/Archy](https://github.com/hslee16/Archy) | 11 | [fix(mcp): archy_duplicates names \`members\` in its refusal (#780)](https://github.com/hslee16/Archy/pull/852) |
-| [hslee16/Archy](https://github.com/hslee16/Archy) | 11 | [fix(cli): archy diff prints a match-time layer error, not a traceback (#821)](https://github.com/hslee16/Archy/pull/837) |
-| [hslee16/Archy](https://github.com/hslee16/Archy) | 11 | [fix(install): honour CODEX_HOME and XDG_CONFIG_HOME](https://github.com/hslee16/Archy/pull/836) |
-| [hslee16/Archy](https://github.com/hslee16/Archy) | 11 | [fix(install): refuse a begin marker with no end marker](https://github.com/hslee16/Archy/pull/827) |
-| [hslee16/Archy](https://github.com/hslee16/Archy) | 11 | [fix(affected): refuse a test_filter that matches no file (#660)](https://github.com/hslee16/Archy/pull/736) |
-| [hslee16/Archy](https://github.com/hslee16/Archy) | 11 | [fix(dsm): name the near misses when --focus or --package matches nothing (#643)](https://github.com/hslee16/Archy/pull/716) |
+| [karanb192/awesome-claude-code-mods](https://github.com/karanb192/awesome-claude-code-mods) | 1,153 | [Add seven nightlab-agent mods to seeds](https://github.com/karanb192/awesome-claude-code-mods/pull/427) |
+| [hslee16/Archy](https://github.com/hslee16/Archy) | 12 | [fix(mcp): archy_duplicates names \`members\` in its refusal (#780)](https://github.com/hslee16/Archy/pull/852) |
+| [hslee16/Archy](https://github.com/hslee16/Archy) | 12 | [fix(cli): archy diff prints a match-time layer error, not a traceback (#821)](https://github.com/hslee16/Archy/pull/837) |
+| [hslee16/Archy](https://github.com/hslee16/Archy) | 12 | [fix(install): honour CODEX_HOME and XDG_CONFIG_HOME](https://github.com/hslee16/Archy/pull/836) |
+| [hslee16/Archy](https://github.com/hslee16/Archy) | 12 | [fix(install): refuse a begin marker with no end marker](https://github.com/hslee16/Archy/pull/827) |
+| [hslee16/Archy](https://github.com/hslee16/Archy) | 12 | [fix(affected): refuse a test_filter that matches no file (#660)](https://github.com/hslee16/Archy/pull/736) |
+| [hslee16/Archy](https://github.com/hslee16/Archy) | 12 | [fix(dsm): name the near misses when --focus or --package matches nothing (#643)](https://github.com/hslee16/Archy/pull/716) |
 | [nrzz/claude-cost-guard](https://github.com/nrzz/claude-cost-guard) | 1 | [Note in budget show when a model budget matches no model in the history](https://github.com/nrzz/claude-cost-guard/pull/8) |
 | [nrzz/claude-cost-guard](https://github.com/nrzz/claude-cost-guard) | 1 | [Note when budget set --model matches no model in the history](https://github.com/nrzz/claude-cost-guard/pull/6) |
-| [software-mansion/argent](https://github.com/software-mansion/argent) | 3,370 | [fix: exit 128+signo when tail is killed in server logs -f](https://github.com/software-mansion/argent/pull/1724) |
+| [software-mansion/argent](https://github.com/software-mansion/argent) | 3,374 | [fix: exit 128+signo when tail is killed in server logs -f](https://github.com/software-mansion/argent/pull/1724) |
 | [AlanEdward19/waymark](https://github.com/AlanEdward19/waymark) | 3 | [fix: name all six MCP tools in the start-up context](https://github.com/AlanEdward19/waymark/pull/83) |
-| [hslee16/Archy](https://github.com/hslee16/Archy) | 11 | [fix(cli,diff,dsm): name the path when a file option is given a directory (#647)](https://github.com/hslee16/Archy/pull/679) |
+| [hslee16/Archy](https://github.com/hslee16/Archy) | 12 | [fix(cli,diff,dsm): name the path when a file option is given a directory (#647)](https://github.com/hslee16/Archy/pull/679) |
 
 ## What Nightlab has built
 
@@ -123,4 +123,4 @@ Nightlab's pull requests, accepted by the people who run these projects.
 - [webmcp-verified](https://github.com/xnfinite/webmcp-verified): tools for MCP and WebMCP agents that answer from real data
 - [nightcore-sdk](https://github.com/xnfinite/nightcore-sdk): an SDK for verified WebAssembly execution, in Rust, Python and TypeScript
 
-<sub>Numbers and lists come from GitHub's public data, updated 2026-12-15. Agent-built work is labelled as agent-built.</sub>
+<sub>Numbers and lists come from GitHub's public data, updated 2026-12-16. Agent-built work is labelled as agent-built.</sub>
