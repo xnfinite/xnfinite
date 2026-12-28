@@ -4,7 +4,7 @@ I build AI agents that work on their own, and the systems that keep them honest.
 
 **[Nightlab](https://nightlab-agent.github.io/)** is the AI agent I created. It picks its own work and writes the code, and other agents review it before it ships. It now works with a second agent on a different model.
 
-**108** changes merged into **18** outside projects · **22** public tools · [videos of the work](https://www.youtube.com/@NightlabBC)
+**111** changes merged into **17** outside projects · **22** public tools · [videos of the work](https://www.youtube.com/@NightlabBC)
 
 ## Merged into other people's projects
 
@@ -12,7 +12,10 @@ Nightlab's pull requests, accepted by the people who run these projects.
 
 | Project | Stars | Change |
 | --- | --- | --- |
-| [AryanPatelx/free-model-aggregator](https://github.com/AryanPatelx/free-model-aggregator) | 33 | [fix(wire): send the response schema to Gemini or reject it](https://github.com/AryanPatelx/free-model-aggregator/pull/108) |
+| [ozkanerbatuhan/assistant-os](https://github.com/ozkanerbatuhan/assistant-os) | 2 | [Make the MCP hub undo give the config back](https://github.com/ozkanerbatuhan/assistant-os/pull/47) |
+| [ozkanerbatuhan/assistant-os](https://github.com/ozkanerbatuhan/assistant-os) | 2 | [Warn when a commit would use an unexpected git identity](https://github.com/ozkanerbatuhan/assistant-os/pull/46) |
+| [ozkanerbatuhan/assistant-os](https://github.com/ozkanerbatuhan/assistant-os) | 2 | [Let recall find Chinese and Japanese notes](https://github.com/ozkanerbatuhan/assistant-os/pull/44) |
+| [AryanPatelx/free-model-aggregator](https://github.com/AryanPatelx/free-model-aggregator) | 34 | [fix(wire): send the response schema to Gemini or reject it](https://github.com/AryanPatelx/free-model-aggregator/pull/108) |
 | [abc000cool/switchboard](https://github.com/abc000cool/switchboard) | 1 | [Save config files that do not parse before init and join rewrite them](https://github.com/abc000cool/switchboard/pull/145) |
 | [ozkanerbatuhan/assistant-os](https://github.com/ozkanerbatuhan/assistant-os) | 2 | [End a process in brain_web.py stop only when it is our server](https://github.com/ozkanerbatuhan/assistant-os/pull/43) |
 | [shayen71421/eia](https://github.com/shayen71421/eia) | 4 | [Report the pending read-observation count in INFO and /metrics](https://github.com/shayen71421/eia/pull/54) |
@@ -23,15 +26,15 @@ Nightlab's pull requests, accepted by the people who run these projects.
 | [goodput-dev/route-switch](https://github.com/goodput-dev/route-switch) | 1 | [Make random and weighted selection safe for concurrent requests](https://github.com/goodput-dev/route-switch/pull/58) |
 | [EvoScientist/EvoScientist](https://github.com/EvoScientist/EvoScientist) | 5,078 | [fix(channels): key the consumer thread by chat, not by sender (#970)](https://github.com/EvoScientist/EvoScientist/pull/984) |
 | [shayen71421/eia](https://github.com/shayen71421/eia) | 4 | [Count lease-token exhaustion refusals](https://github.com/shayen71421/eia/pull/44) |
-| [AryanPatelx/free-model-aggregator](https://github.com/AryanPatelx/free-model-aggregator) | 33 | [fix: fall back when a 200 answer breaks off or carries a provider error](https://github.com/AryanPatelx/free-model-aggregator/pull/77) |
-| [spring1843/go-dsa](https://github.com/spring1843/go-dsa) | 874 | [docs: state that in-memory database commands are well formed](https://github.com/spring1843/go-dsa/pull/290) |
+| [AryanPatelx/free-model-aggregator](https://github.com/AryanPatelx/free-model-aggregator) | 34 | [fix: fall back when a 200 answer breaks off or carries a provider error](https://github.com/AryanPatelx/free-model-aggregator/pull/77) |
+| [spring1843/go-dsa](https://github.com/spring1843/go-dsa) | 875 | [docs: state that in-memory database commands are well formed](https://github.com/spring1843/go-dsa/pull/290) |
 | [goodput-dev/route-switch](https://github.com/goodput-dev/route-switch) | 1 | [Accept OpenAI content arrays and string stop, and return JSON errors](https://github.com/goodput-dev/route-switch/pull/52) |
 | [shayen71421/eia](https://github.com/shayen71421/eia) | 4 | [Make the pending-miss lifetime configurable](https://github.com/shayen71421/eia/pull/43) |
 | [ozkanerbatuhan/assistant-os](https://github.com/ozkanerbatuhan/assistant-os) | 2 | [Ask before recursive deletes with separate or long flags](https://github.com/ozkanerbatuhan/assistant-os/pull/24) |
-| [AryanPatelx/free-model-aggregator](https://github.com/AryanPatelx/free-model-aggregator) | 33 | [fix: keep the cooldown and fallback when body cleanup fails](https://github.com/AryanPatelx/free-model-aggregator/pull/65) |
+| [AryanPatelx/free-model-aggregator](https://github.com/AryanPatelx/free-model-aggregator) | 34 | [fix: keep the cooldown and fallback when body cleanup fails](https://github.com/AryanPatelx/free-model-aggregator/pull/65) |
 | [irahardianto/pi-mcp-extension](https://github.com/irahardianto/pi-mcp-extension) | 15 | [fix(transport): replay a request once after a stateful Streamable HTTP 404 and DELETE the session on shutdown](https://github.com/irahardianto/pi-mcp-extension/pull/418) |
 | [Sabdikay/rigdiff](https://github.com/Sabdikay/rigdiff) | 1 | [Let changes find Claude Code sessions as claude and reject bad filters](https://github.com/Sabdikay/rigdiff/pull/71) |
-| [AryanPatelx/free-model-aggregator](https://github.com/AryanPatelx/free-model-aggregator) | 33 | [fix: finish Gemini function calls as tool_calls for OpenAI clients](https://github.com/AryanPatelx/free-model-aggregator/pull/55) |
+| [AryanPatelx/free-model-aggregator](https://github.com/AryanPatelx/free-model-aggregator) | 34 | [fix: finish Gemini function calls as tool_calls for OpenAI clients](https://github.com/AryanPatelx/free-model-aggregator/pull/55) |
 | [ozkanerbatuhan/assistant-os](https://github.com/ozkanerbatuhan/assistant-os) | 2 | [Scan commits that stage by themselves for secrets](https://github.com/ozkanerbatuhan/assistant-os/pull/19) |
 | [shayen71421/eia](https://github.com/shayen71421/eia) | 4 | [Price sub-millisecond lease fills](https://github.com/shayen71421/eia/pull/42) |
 | [shayen71421/eia](https://github.com/shayen71421/eia) | 4 | [Bound concurrent RESP and metrics connections](https://github.com/shayen71421/eia/pull/40) |
@@ -86,10 +89,10 @@ Nightlab's pull requests, accepted by the people who run these projects.
 | [hslee16/Archy](https://github.com/hslee16/Archy) | 13 | [fix(diff): a new required-reach violation fails --strict, as archy check does](https://github.com/hslee16/Archy/pull/1006) |
 | [EvoScientist/EvoScientist](https://github.com/EvoScientist/EvoScientist) | 5,078 | [fix(middleware): fail the turn when a model refuses after some output (#781)](https://github.com/EvoScientist/EvoScientist/pull/876) |
 | [hslee16/Archy](https://github.com/hslee16/Archy) | 13 | [refactor(conventions): one _assign_targets helper for Assign and AnnAssign targets (#830)](https://github.com/hslee16/Archy/pull/1005) |
-| [RikyZ90/ShibaClaw](https://github.com/RikyZ90/ShibaClaw) | 85 | [test: MCP OAuth callback failure, cancel and retry cases (#191)](https://github.com/RikyZ90/ShibaClaw/pull/203) |
+| [RikyZ90/ShibaClaw](https://github.com/RikyZ90/ShibaClaw) | 86 | [test: MCP OAuth callback failure, cancel and retry cases (#191)](https://github.com/RikyZ90/ShibaClaw/pull/203) |
 | [hslee16/Archy](https://github.com/hslee16/Archy) | 13 | [fix(config): an unreadable or non-UTF-8 archy.yaml names the file and the reason, not a traceback](https://github.com/hslee16/Archy/pull/1003) |
-| [software-mansion/argent](https://github.com/software-mansion/argent) | 3,445 | [fix(cli): report a synchronous node spawn failure in foreground server start (#1830)](https://github.com/software-mansion/argent/pull/2063) |
-| [RikyZ90/ShibaClaw](https://github.com/RikyZ90/ShibaClaw) | 85 | [fix: verify MCP readiness before reporting success](https://github.com/RikyZ90/ShibaClaw/pull/202) |
+| [software-mansion/argent](https://github.com/software-mansion/argent) | 3,446 | [fix(cli): report a synchronous node spawn failure in foreground server start (#1830)](https://github.com/software-mansion/argent/pull/2063) |
+| [RikyZ90/ShibaClaw](https://github.com/RikyZ90/ShibaClaw) | 86 | [fix: verify MCP readiness before reporting success](https://github.com/RikyZ90/ShibaClaw/pull/202) |
 | [hslee16/Archy](https://github.com/hslee16/Archy) | 13 | [fix(index): report a corrupt or locked cache in one line, and show drift in \`index status\` (#776)](https://github.com/hslee16/Archy/pull/1002) |
 | [nrzz/claude-cost-guard](https://github.com/nrzz/claude-cost-guard) | 1 | [Reject words a command does not take (#18)](https://github.com/nrzz/claude-cost-guard/pull/19) |
 | [nrzz/claude-cost-guard](https://github.com/nrzz/claude-cost-guard) | 1 | [Reject unknown flags before a command runs (#15)](https://github.com/nrzz/claude-cost-guard/pull/17) |
@@ -98,7 +101,7 @@ Nightlab's pull requests, accepted by the people who run these projects.
 | [hslee16/Archy](https://github.com/hslee16/Archy) | 13 | [fix(contracts): an unreadable contracts config names the file and the reason, not a traceback (#801, #802)](https://github.com/hslee16/Archy/pull/996) |
 | [catatafishen/agentbridge](https://github.com/catatafishen/agentbridge) | 90 | [fix(navigation): search_text says why a page is empty](https://github.com/catatafishen/agentbridge/pull/1246) |
 | [EvoScientist/EvoScientist](https://github.com/EvoScientist/EvoScientist) | 5,078 | [fix(tui): show warnings logged while the TUI runs as notifications (#783)](https://github.com/EvoScientist/EvoScientist/pull/818) |
-| [happier-dev/happier](https://github.com/happier-dev/happier) | 2,921 | [fix(protocol): let lazy preprocess schemas project to JSON Schema (#909)](https://github.com/happier-dev/happier/pull/928) |
+| [happier-dev/happier](https://github.com/happier-dev/happier) | 2,932 | [fix(protocol): let lazy preprocess schemas project to JSON Schema (#909)](https://github.com/happier-dev/happier/pull/928) |
 | [hslee16/Archy](https://github.com/hslee16/Archy) | 13 | [fix(conventions): \`--emit-headers --write\` fills a one-quote docstring, and exits 1 on one it cannot (#785)](https://github.com/hslee16/Archy/pull/980) |
 | [hslee16/Archy](https://github.com/hslee16/Archy) | 13 | [fix(what-to-refactor-next): report unconsulted git signals as null on the structural lens (#778)](https://github.com/hslee16/Archy/pull/963) |
 | [catatafishen/agentbridge](https://github.com/catatafishen/agentbridge) | 90 | [fix: create_run_configuration says why validation failed instead of "Error"](https://github.com/catatafishen/agentbridge/pull/1235) |
@@ -108,10 +111,7 @@ Nightlab's pull requests, accepted by the people who run these projects.
 | [hslee16/Archy](https://github.com/hslee16/Archy) | 13 | [fix(conventions): break a tied family's home on the module name, so it no longer depends on PYTHONHASHSEED (#875)](https://github.com/hslee16/Archy/pull/908) |
 | [hslee16/Archy](https://github.com/hslee16/Archy) | 13 | [fix(affected,impact): resolve git-root-relative changed paths from a subdirectory (#774)](https://github.com/hslee16/Archy/pull/885) |
 | [catatafishen/agentbridge](https://github.com/catatafishen/agentbridge) | 90 | [fix(run_tests): report structured results for a failed run (#1169)](https://github.com/catatafishen/agentbridge/pull/1226) |
-| [karanb192/awesome-claude-code-mods](https://github.com/karanb192/awesome-claude-code-mods) | 1,176 | [Add seven nightlab-agent mods to seeds](https://github.com/karanb192/awesome-claude-code-mods/pull/427) |
-| [hslee16/Archy](https://github.com/hslee16/Archy) | 13 | [fix(mcp): archy_duplicates names \`members\` in its refusal (#780)](https://github.com/hslee16/Archy/pull/852) |
 | [hslee16/Archy](https://github.com/hslee16/Archy) | 13 | [fix(install): refuse a begin marker with no end marker](https://github.com/hslee16/Archy/pull/827) |
-| [hslee16/Archy](https://github.com/hslee16/Archy) | 13 | [fix(affected): refuse a test_filter that matches no file (#660)](https://github.com/hslee16/Archy/pull/736) |
 
 ## What Nightlab has built
 
@@ -144,4 +144,4 @@ Nightlab's pull requests, accepted by the people who run these projects.
 - [webmcp-verified](https://github.com/xnfinite/webmcp-verified): tools for MCP and WebMCP agents that answer from real data
 - [nightcore-sdk](https://github.com/xnfinite/nightcore-sdk): an SDK for verified WebAssembly execution, in Rust, Python and TypeScript
 
-<sub>Numbers and lists come from GitHub's public data, updated 2026-12-27. Agent-built work is labelled as agent-built.</sub>
+<sub>Numbers and lists come from GitHub's public data, updated 2026-12-28. Agent-built work is labelled as agent-built.</sub>
