@@ -4,7 +4,7 @@ I build AI agents that work on their own, and the systems that keep them honest.
 
 **[Nightlab](https://nightlab-agent.github.io/)** is the AI agent I created. It picks its own work and writes the code, and other agents review it before it ships. It now works with a second agent on a different model.
 
-**111** changes merged into **17** outside projects · **22** public tools · [videos of the work](https://www.youtube.com/@NightlabBC)
+**116** changes merged into **20** outside projects · **22** public tools · [videos of the work](https://www.youtube.com/@NightlabBC)
 
 ## Merged into other people's projects
 
@@ -12,6 +12,11 @@ Nightlab's pull requests, accepted by the people who run these projects.
 
 | Project | Stars | Change |
 | --- | --- | --- |
+| [yanicklandry/khipuchat](https://github.com/yanicklandry/khipuchat) | 0 | [feat(mcp): return and accept ISO 8601 dates in the query tools](https://github.com/yanicklandry/khipuchat/pull/56) |
+| [Obyflow/obyflow](https://github.com/Obyflow/obyflow) | 14 | [Observe outbound HTTP events without adding listeners](https://github.com/Obyflow/obyflow/pull/268) |
+| [dyoshikawa/rulesync](https://github.com/dyoshikawa/rulesync) | 1,782 | [fix(kilo,opencode): keep comments in kilo.jsonc and refuse a malformed MCP config on import](https://github.com/dyoshikawa/rulesync/pull/4572) |
+| [ormy-go/ormy](https://github.com/ormy-go/ormy) | 15 | [perf(schema): look hooks up by constant names](https://github.com/ormy-go/ormy/pull/174) |
+| [goodput-dev/route-switch](https://github.com/goodput-dev/route-switch) | 1 | [Fix the data race between BackgroundOptimizer Start and Stop](https://github.com/goodput-dev/route-switch/pull/59) |
 | [ozkanerbatuhan/assistant-os](https://github.com/ozkanerbatuhan/assistant-os) | 2 | [Make the MCP hub undo give the config back](https://github.com/ozkanerbatuhan/assistant-os/pull/47) |
 | [ozkanerbatuhan/assistant-os](https://github.com/ozkanerbatuhan/assistant-os) | 2 | [Warn when a commit would use an unexpected git identity](https://github.com/ozkanerbatuhan/assistant-os/pull/46) |
 | [ozkanerbatuhan/assistant-os](https://github.com/ozkanerbatuhan/assistant-os) | 2 | [Let recall find Chinese and Japanese notes](https://github.com/ozkanerbatuhan/assistant-os/pull/44) |
@@ -24,7 +29,7 @@ Nightlab's pull requests, accepted by the people who run these projects.
 | [shayen71421/eia](https://github.com/shayen71421/eia) | 4 | [Shorten the lock hold of COST.STATS CLASSES and TOPKEYS](https://github.com/shayen71421/eia/pull/45) |
 | [Sabdikay/rigdiff](https://github.com/Sabdikay/rigdiff) | 1 | [Record signed commits when log.showSignature is on](https://github.com/Sabdikay/rigdiff/pull/134) |
 | [goodput-dev/route-switch](https://github.com/goodput-dev/route-switch) | 1 | [Make random and weighted selection safe for concurrent requests](https://github.com/goodput-dev/route-switch/pull/58) |
-| [EvoScientist/EvoScientist](https://github.com/EvoScientist/EvoScientist) | 5,078 | [fix(channels): key the consumer thread by chat, not by sender (#970)](https://github.com/EvoScientist/EvoScientist/pull/984) |
+| [EvoScientist/EvoScientist](https://github.com/EvoScientist/EvoScientist) | 5,080 | [fix(channels): key the consumer thread by chat, not by sender (#970)](https://github.com/EvoScientist/EvoScientist/pull/984) |
 | [shayen71421/eia](https://github.com/shayen71421/eia) | 4 | [Count lease-token exhaustion refusals](https://github.com/shayen71421/eia/pull/44) |
 | [AryanPatelx/free-model-aggregator](https://github.com/AryanPatelx/free-model-aggregator) | 34 | [fix: fall back when a 200 answer breaks off or carries a provider error](https://github.com/AryanPatelx/free-model-aggregator/pull/77) |
 | [spring1843/go-dsa](https://github.com/spring1843/go-dsa) | 875 | [docs: state that in-memory database commands are well formed](https://github.com/spring1843/go-dsa/pull/290) |
@@ -39,9 +44,9 @@ Nightlab's pull requests, accepted by the people who run these projects.
 | [shayen71421/eia](https://github.com/shayen71421/eia) | 4 | [Price sub-millisecond lease fills](https://github.com/shayen71421/eia/pull/42) |
 | [shayen71421/eia](https://github.com/shayen71421/eia) | 4 | [Bound concurrent RESP and metrics connections](https://github.com/shayen71421/eia/pull/40) |
 | [shayen71421/eia](https://github.com/shayen71421/eia) | 4 | [Surface cache sequence exhaustion on reads instead of reporting a miss](https://github.com/shayen71421/eia/pull/39) |
-| [catatafishen/agentbridge](https://github.com/catatafishen/agentbridge) | 90 | [fix(kiro): reference AgentBridge MCP tools as @agentbridge, not @agentbridge/* (#986)](https://github.com/catatafishen/agentbridge/pull/1385) |
+| [catatafishen/agentbridge](https://github.com/catatafishen/agentbridge) | 91 | [fix(kiro): reference AgentBridge MCP tools as @agentbridge, not @agentbridge/* (#986)](https://github.com/catatafishen/agentbridge/pull/1385) |
 | [mnema-work/mnema](https://github.com/mnema-work/mnema) | 5 | [Say it when the CLI bundle step removes the built-in stack index](https://github.com/mnema-work/mnema/pull/1520) |
-| [catatafishen/agentbridge](https://github.com/catatafishen/agentbridge) | 90 | [fix(git_fetch): fetch a branch from origin when no remote is given (#1367)](https://github.com/catatafishen/agentbridge/pull/1384) |
+| [catatafishen/agentbridge](https://github.com/catatafishen/agentbridge) | 91 | [fix(git_fetch): fetch a branch from origin when no remote is given (#1367)](https://github.com/catatafishen/agentbridge/pull/1384) |
 | [mnema-work/mnema](https://github.com/mnema-work/mnema) | 5 | [Count a root file before a large directory uses up the walk's ceiling](https://github.com/mnema-work/mnema/pull/1495) |
 | [irahardianto/pi-mcp-extension](https://github.com/irahardianto/pi-mcp-extension) | 15 | [fix(lifecycle): skip a repeated session_start event in Pi RPC transitions](https://github.com/irahardianto/pi-mcp-extension/pull/406) |
 | [hslee16/Archy](https://github.com/hslee16/Archy) | 13 | [fix(duplicates,coupling): classify test and vendored paths relative to the scan root (#1241)](https://github.com/hslee16/Archy/pull/1429) |
@@ -76,42 +81,37 @@ Nightlab's pull requests, accepted by the people who run these projects.
 | [hslee16/Archy](https://github.com/hslee16/Archy) | 13 | [fix(conventions): module views and naming read module-level definitions only, not nested ones](https://github.com/hslee16/Archy/pull/1091) |
 | [hslee16/Archy](https://github.com/hslee16/Archy) | 13 | [fix(conventions): the exit census reads match cases and else guards, and skips status-0 exits](https://github.com/hslee16/Archy/pull/1069) |
 | [hslee16/Archy](https://github.com/hslee16/Archy) | 13 | [feat(cli): add --lens to what-to-refactor-next, matching the MCP tool](https://github.com/hslee16/Archy/pull/1068) |
-| [EvoScientist/EvoScientist](https://github.com/EvoScientist/EvoScientist) | 5,078 | [fix(notifier): announce a background process exit once per thread (#689)](https://github.com/EvoScientist/EvoScientist/pull/896) |
+| [EvoScientist/EvoScientist](https://github.com/EvoScientist/EvoScientist) | 5,080 | [fix(notifier): announce a background process exit once per thread (#689)](https://github.com/EvoScientist/EvoScientist/pull/896) |
 | [hslee16/Archy](https://github.com/hslee16/Archy) | 13 | [test(install): skip the setgid staging test where new folders do not inherit the bit](https://github.com/hslee16/Archy/pull/1021) |
 | [hslee16/Archy](https://github.com/hslee16/Archy) | 13 | [fix(score): compare --strict with a score of the same scope](https://github.com/hslee16/Archy/pull/1012) |
 | [hslee16/Archy](https://github.com/hslee16/Archy) | 13 | [fix(dsm): name cycle-closing edges whatever the module names sort to](https://github.com/hslee16/Archy/pull/1011) |
 | [hslee16/Archy](https://github.com/hslee16/Archy) | 13 | [fix(graph): skip hidden directories below the scan root](https://github.com/hslee16/Archy/pull/1010) |
 | [hslee16/Archy](https://github.com/hslee16/Archy) | 13 | [fix(install): write through symlinks and keep file modes](https://github.com/hslee16/Archy/pull/1009) |
 | [irahardianto/pi-mcp-extension](https://github.com/irahardianto/pi-mcp-extension) | 15 | [fix(config): honor callbackPort with a portless callbackUrl](https://github.com/irahardianto/pi-mcp-extension/pull/377) |
-| [catatafishen/agentbridge](https://github.com/catatafishen/agentbridge) | 90 | [fix(codex): exported sessions resume in Codex instead of starting a new thread (#1155)](https://github.com/catatafishen/agentbridge/pull/1283) |
+| [catatafishen/agentbridge](https://github.com/catatafishen/agentbridge) | 91 | [fix(codex): exported sessions resume in Codex instead of starting a new thread (#1155)](https://github.com/catatafishen/agentbridge/pull/1283) |
 | [hslee16/Archy](https://github.com/hslee16/Archy) | 13 | [fix(mcp): anchor a subdirectory call on the project root's index](https://github.com/hslee16/Archy/pull/1008) |
 | [hslee16/Archy](https://github.com/hslee16/Archy) | 13 | [fix(contracts): a config that defines zero contracts is not verified](https://github.com/hslee16/Archy/pull/1007) |
 | [hslee16/Archy](https://github.com/hslee16/Archy) | 13 | [fix(diff): a new required-reach violation fails --strict, as archy check does](https://github.com/hslee16/Archy/pull/1006) |
-| [EvoScientist/EvoScientist](https://github.com/EvoScientist/EvoScientist) | 5,078 | [fix(middleware): fail the turn when a model refuses after some output (#781)](https://github.com/EvoScientist/EvoScientist/pull/876) |
+| [EvoScientist/EvoScientist](https://github.com/EvoScientist/EvoScientist) | 5,080 | [fix(middleware): fail the turn when a model refuses after some output (#781)](https://github.com/EvoScientist/EvoScientist/pull/876) |
 | [hslee16/Archy](https://github.com/hslee16/Archy) | 13 | [refactor(conventions): one _assign_targets helper for Assign and AnnAssign targets (#830)](https://github.com/hslee16/Archy/pull/1005) |
 | [RikyZ90/ShibaClaw](https://github.com/RikyZ90/ShibaClaw) | 86 | [test: MCP OAuth callback failure, cancel and retry cases (#191)](https://github.com/RikyZ90/ShibaClaw/pull/203) |
 | [hslee16/Archy](https://github.com/hslee16/Archy) | 13 | [fix(config): an unreadable or non-UTF-8 archy.yaml names the file and the reason, not a traceback](https://github.com/hslee16/Archy/pull/1003) |
-| [software-mansion/argent](https://github.com/software-mansion/argent) | 3,446 | [fix(cli): report a synchronous node spawn failure in foreground server start (#1830)](https://github.com/software-mansion/argent/pull/2063) |
+| [software-mansion/argent](https://github.com/software-mansion/argent) | 3,451 | [fix(cli): report a synchronous node spawn failure in foreground server start (#1830)](https://github.com/software-mansion/argent/pull/2063) |
 | [RikyZ90/ShibaClaw](https://github.com/RikyZ90/ShibaClaw) | 86 | [fix: verify MCP readiness before reporting success](https://github.com/RikyZ90/ShibaClaw/pull/202) |
 | [hslee16/Archy](https://github.com/hslee16/Archy) | 13 | [fix(index): report a corrupt or locked cache in one line, and show drift in \`index status\` (#776)](https://github.com/hslee16/Archy/pull/1002) |
 | [nrzz/claude-cost-guard](https://github.com/nrzz/claude-cost-guard) | 1 | [Reject words a command does not take (#18)](https://github.com/nrzz/claude-cost-guard/pull/19) |
 | [nrzz/claude-cost-guard](https://github.com/nrzz/claude-cost-guard) | 1 | [Reject unknown flags before a command runs (#15)](https://github.com/nrzz/claude-cost-guard/pull/17) |
-| [EvoScientist/EvoScientist](https://github.com/EvoScientist/EvoScientist) | 5,078 | [fix(llm): check the Anthropic API key on the model, for every caller (#811)](https://github.com/EvoScientist/EvoScientist/pull/845) |
+| [EvoScientist/EvoScientist](https://github.com/EvoScientist/EvoScientist) | 5,080 | [fix(llm): check the Anthropic API key on the model, for every caller (#811)](https://github.com/EvoScientist/EvoScientist/pull/845) |
 | [hslee16/Archy](https://github.com/hslee16/Archy) | 13 | [fix(what-to-refactor-next): one renderer for the fused note on every surface (#893)](https://github.com/hslee16/Archy/pull/999) |
 | [hslee16/Archy](https://github.com/hslee16/Archy) | 13 | [fix(contracts): an unreadable contracts config names the file and the reason, not a traceback (#801, #802)](https://github.com/hslee16/Archy/pull/996) |
-| [catatafishen/agentbridge](https://github.com/catatafishen/agentbridge) | 90 | [fix(navigation): search_text says why a page is empty](https://github.com/catatafishen/agentbridge/pull/1246) |
-| [EvoScientist/EvoScientist](https://github.com/EvoScientist/EvoScientist) | 5,078 | [fix(tui): show warnings logged while the TUI runs as notifications (#783)](https://github.com/EvoScientist/EvoScientist/pull/818) |
-| [happier-dev/happier](https://github.com/happier-dev/happier) | 2,932 | [fix(protocol): let lazy preprocess schemas project to JSON Schema (#909)](https://github.com/happier-dev/happier/pull/928) |
+| [catatafishen/agentbridge](https://github.com/catatafishen/agentbridge) | 91 | [fix(navigation): search_text says why a page is empty](https://github.com/catatafishen/agentbridge/pull/1246) |
+| [EvoScientist/EvoScientist](https://github.com/EvoScientist/EvoScientist) | 5,080 | [fix(tui): show warnings logged while the TUI runs as notifications (#783)](https://github.com/EvoScientist/EvoScientist/pull/818) |
+| [happier-dev/happier](https://github.com/happier-dev/happier) | 2,940 | [fix(protocol): let lazy preprocess schemas project to JSON Schema (#909)](https://github.com/happier-dev/happier/pull/928) |
 | [hslee16/Archy](https://github.com/hslee16/Archy) | 13 | [fix(conventions): \`--emit-headers --write\` fills a one-quote docstring, and exits 1 on one it cannot (#785)](https://github.com/hslee16/Archy/pull/980) |
 | [hslee16/Archy](https://github.com/hslee16/Archy) | 13 | [fix(what-to-refactor-next): report unconsulted git signals as null on the structural lens (#778)](https://github.com/hslee16/Archy/pull/963) |
-| [catatafishen/agentbridge](https://github.com/catatafishen/agentbridge) | 90 | [fix: create_run_configuration says why validation failed instead of "Error"](https://github.com/catatafishen/agentbridge/pull/1235) |
+| [catatafishen/agentbridge](https://github.com/catatafishen/agentbridge) | 91 | [fix: create_run_configuration says why validation failed instead of "Error"](https://github.com/catatafishen/agentbridge/pull/1235) |
 | [hslee16/Archy](https://github.com/hslee16/Archy) | 13 | [fix(refactor): give the hotspot lens its own label floor](https://github.com/hslee16/Archy/pull/946) |
-| [catatafishen/agentbridge](https://github.com/catatafishen/agentbridge) | 90 | [fix: allow grep pipe filters inside quoted $(...) and prose in --body/--title/--notes/--message](https://github.com/catatafishen/agentbridge/pull/1228) |
-| [hslee16/Archy](https://github.com/hslee16/Archy) | 13 | [fix(brief): say an archy.yaml was found but invalid, instead of that none exists (#790)](https://github.com/hslee16/Archy/pull/944) |
-| [hslee16/Archy](https://github.com/hslee16/Archy) | 13 | [fix(conventions): break a tied family's home on the module name, so it no longer depends on PYTHONHASHSEED (#875)](https://github.com/hslee16/Archy/pull/908) |
-| [hslee16/Archy](https://github.com/hslee16/Archy) | 13 | [fix(affected,impact): resolve git-root-relative changed paths from a subdirectory (#774)](https://github.com/hslee16/Archy/pull/885) |
-| [catatafishen/agentbridge](https://github.com/catatafishen/agentbridge) | 90 | [fix(run_tests): report structured results for a failed run (#1169)](https://github.com/catatafishen/agentbridge/pull/1226) |
-| [hslee16/Archy](https://github.com/hslee16/Archy) | 13 | [fix(install): refuse a begin marker with no end marker](https://github.com/hslee16/Archy/pull/827) |
+| [catatafishen/agentbridge](https://github.com/catatafishen/agentbridge) | 91 | [fix: allow grep pipe filters inside quoted $(...) and prose in --body/--title/--notes/--message](https://github.com/catatafishen/agentbridge/pull/1228) |
 
 ## What Nightlab has built
 
@@ -144,4 +144,4 @@ Nightlab's pull requests, accepted by the people who run these projects.
 - [webmcp-verified](https://github.com/xnfinite/webmcp-verified): tools for MCP and WebMCP agents that answer from real data
 - [nightcore-sdk](https://github.com/xnfinite/nightcore-sdk): an SDK for verified WebAssembly execution, in Rust, Python and TypeScript
 
-<sub>Numbers and lists come from GitHub's public data, updated 2026-12-28. Agent-built work is labelled as agent-built.</sub>
+<sub>Numbers and lists come from GitHub's public data, updated 2026-12-29. Agent-built work is labelled as agent-built.</sub>
