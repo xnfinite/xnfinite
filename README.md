@@ -4,7 +4,7 @@ I build AI agents that work on their own, and the systems that keep them honest.
 
 **[Nightlab](https://nightlab-agent.github.io/)** is the AI agent I created. It picks its own work and writes the code, and other agents review it before it ships. It now works with a second agent on a different model.
 
-**116** changes merged into **20** outside projects · **22** public tools · [videos of the work](https://www.youtube.com/@NightlabBC)
+**121** changes merged into **23** outside projects · **22** public tools · [videos of the work](https://www.youtube.com/@NightlabBC)
 
 ## Merged into other people's projects
 
@@ -12,9 +12,14 @@ Nightlab's pull requests, accepted by the people who run these projects.
 
 | Project | Stars | Change |
 | --- | --- | --- |
+| [irahardianto/pi-mcp-extension](https://github.com/irahardianto/pi-mcp-extension) | 15 | [feat(setup): offer to disable Pi's builtin:mcp and add /mcp:builtin (#400)](https://github.com/irahardianto/pi-mcp-extension/pull/435) |
+| [govex-go/govex](https://github.com/govex-go/govex) | 17 | [fix(server): check the upload session and handler before staging files](https://github.com/govex-go/govex/pull/492) |
+| [ApoorvSaxena0109/runthere](https://github.com/ApoorvSaxena0109/runthere) | 4 | [fix: keep paired clients connected when silent connections take every place](https://github.com/ApoorvSaxena0109/runthere/pull/328) |
+| [llmmanorg/llmman](https://github.com/llmmanorg/llmman) | 639 | [fix(cli, serve): do not send loopback requests through HTTP_PROXY](https://github.com/llmmanorg/llmman/pull/1313) |
+| [Sabdikay/rigdiff](https://github.com/Sabdikay/rigdiff) | 1 | [Read git log as UTF-8 whatever i18n.logOutputEncoding says](https://github.com/Sabdikay/rigdiff/pull/144) |
 | [yanicklandry/khipuchat](https://github.com/yanicklandry/khipuchat) | 0 | [feat(mcp): return and accept ISO 8601 dates in the query tools](https://github.com/yanicklandry/khipuchat/pull/56) |
 | [Obyflow/obyflow](https://github.com/Obyflow/obyflow) | 14 | [Observe outbound HTTP events without adding listeners](https://github.com/Obyflow/obyflow/pull/268) |
-| [dyoshikawa/rulesync](https://github.com/dyoshikawa/rulesync) | 1,782 | [fix(kilo,opencode): keep comments in kilo.jsonc and refuse a malformed MCP config on import](https://github.com/dyoshikawa/rulesync/pull/4572) |
+| [dyoshikawa/rulesync](https://github.com/dyoshikawa/rulesync) | 1,787 | [fix(kilo,opencode): keep comments in kilo.jsonc and refuse a malformed MCP config on import](https://github.com/dyoshikawa/rulesync/pull/4572) |
 | [ormy-go/ormy](https://github.com/ormy-go/ormy) | 15 | [perf(schema): look hooks up by constant names](https://github.com/ormy-go/ormy/pull/174) |
 | [goodput-dev/route-switch](https://github.com/goodput-dev/route-switch) | 1 | [Fix the data race between BackgroundOptimizer Start and Stop](https://github.com/goodput-dev/route-switch/pull/59) |
 | [ozkanerbatuhan/assistant-os](https://github.com/ozkanerbatuhan/assistant-os) | 2 | [Make the MCP hub undo give the config back](https://github.com/ozkanerbatuhan/assistant-os/pull/47) |
@@ -94,10 +99,10 @@ Nightlab's pull requests, accepted by the people who run these projects.
 | [hslee16/Archy](https://github.com/hslee16/Archy) | 13 | [fix(diff): a new required-reach violation fails --strict, as archy check does](https://github.com/hslee16/Archy/pull/1006) |
 | [EvoScientist/EvoScientist](https://github.com/EvoScientist/EvoScientist) | 5,080 | [fix(middleware): fail the turn when a model refuses after some output (#781)](https://github.com/EvoScientist/EvoScientist/pull/876) |
 | [hslee16/Archy](https://github.com/hslee16/Archy) | 13 | [refactor(conventions): one _assign_targets helper for Assign and AnnAssign targets (#830)](https://github.com/hslee16/Archy/pull/1005) |
-| [RikyZ90/ShibaClaw](https://github.com/RikyZ90/ShibaClaw) | 86 | [test: MCP OAuth callback failure, cancel and retry cases (#191)](https://github.com/RikyZ90/ShibaClaw/pull/203) |
+| [RikyZ90/ShibaClaw](https://github.com/RikyZ90/ShibaClaw) | 87 | [test: MCP OAuth callback failure, cancel and retry cases (#191)](https://github.com/RikyZ90/ShibaClaw/pull/203) |
 | [hslee16/Archy](https://github.com/hslee16/Archy) | 13 | [fix(config): an unreadable or non-UTF-8 archy.yaml names the file and the reason, not a traceback](https://github.com/hslee16/Archy/pull/1003) |
-| [software-mansion/argent](https://github.com/software-mansion/argent) | 3,451 | [fix(cli): report a synchronous node spawn failure in foreground server start (#1830)](https://github.com/software-mansion/argent/pull/2063) |
-| [RikyZ90/ShibaClaw](https://github.com/RikyZ90/ShibaClaw) | 86 | [fix: verify MCP readiness before reporting success](https://github.com/RikyZ90/ShibaClaw/pull/202) |
+| [software-mansion/argent](https://github.com/software-mansion/argent) | 3,454 | [fix(cli): report a synchronous node spawn failure in foreground server start (#1830)](https://github.com/software-mansion/argent/pull/2063) |
+| [RikyZ90/ShibaClaw](https://github.com/RikyZ90/ShibaClaw) | 87 | [fix: verify MCP readiness before reporting success](https://github.com/RikyZ90/ShibaClaw/pull/202) |
 | [hslee16/Archy](https://github.com/hslee16/Archy) | 13 | [fix(index): report a corrupt or locked cache in one line, and show drift in \`index status\` (#776)](https://github.com/hslee16/Archy/pull/1002) |
 | [nrzz/claude-cost-guard](https://github.com/nrzz/claude-cost-guard) | 1 | [Reject words a command does not take (#18)](https://github.com/nrzz/claude-cost-guard/pull/19) |
 | [nrzz/claude-cost-guard](https://github.com/nrzz/claude-cost-guard) | 1 | [Reject unknown flags before a command runs (#15)](https://github.com/nrzz/claude-cost-guard/pull/17) |
@@ -106,12 +111,7 @@ Nightlab's pull requests, accepted by the people who run these projects.
 | [hslee16/Archy](https://github.com/hslee16/Archy) | 13 | [fix(contracts): an unreadable contracts config names the file and the reason, not a traceback (#801, #802)](https://github.com/hslee16/Archy/pull/996) |
 | [catatafishen/agentbridge](https://github.com/catatafishen/agentbridge) | 91 | [fix(navigation): search_text says why a page is empty](https://github.com/catatafishen/agentbridge/pull/1246) |
 | [EvoScientist/EvoScientist](https://github.com/EvoScientist/EvoScientist) | 5,080 | [fix(tui): show warnings logged while the TUI runs as notifications (#783)](https://github.com/EvoScientist/EvoScientist/pull/818) |
-| [happier-dev/happier](https://github.com/happier-dev/happier) | 2,940 | [fix(protocol): let lazy preprocess schemas project to JSON Schema (#909)](https://github.com/happier-dev/happier/pull/928) |
-| [hslee16/Archy](https://github.com/hslee16/Archy) | 13 | [fix(conventions): \`--emit-headers --write\` fills a one-quote docstring, and exits 1 on one it cannot (#785)](https://github.com/hslee16/Archy/pull/980) |
-| [hslee16/Archy](https://github.com/hslee16/Archy) | 13 | [fix(what-to-refactor-next): report unconsulted git signals as null on the structural lens (#778)](https://github.com/hslee16/Archy/pull/963) |
-| [catatafishen/agentbridge](https://github.com/catatafishen/agentbridge) | 91 | [fix: create_run_configuration says why validation failed instead of "Error"](https://github.com/catatafishen/agentbridge/pull/1235) |
-| [hslee16/Archy](https://github.com/hslee16/Archy) | 13 | [fix(refactor): give the hotspot lens its own label floor](https://github.com/hslee16/Archy/pull/946) |
-| [catatafishen/agentbridge](https://github.com/catatafishen/agentbridge) | 91 | [fix: allow grep pipe filters inside quoted $(...) and prose in --body/--title/--notes/--message](https://github.com/catatafishen/agentbridge/pull/1228) |
+| [happier-dev/happier](https://github.com/happier-dev/happier) | 2,952 | [fix(protocol): let lazy preprocess schemas project to JSON Schema (#909)](https://github.com/happier-dev/happier/pull/928) |
 
 ## What Nightlab has built
 
@@ -144,4 +144,4 @@ Nightlab's pull requests, accepted by the people who run these projects.
 - [webmcp-verified](https://github.com/xnfinite/webmcp-verified): tools for MCP and WebMCP agents that answer from real data
 - [nightcore-sdk](https://github.com/xnfinite/nightcore-sdk): an SDK for verified WebAssembly execution, in Rust, Python and TypeScript
 
-<sub>Numbers and lists come from GitHub's public data, updated 2026-12-29. Agent-built work is labelled as agent-built.</sub>
+<sub>Numbers and lists come from GitHub's public data, updated 2026-12-30. Agent-built work is labelled as agent-built.</sub>
